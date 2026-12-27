@@ -1,4 +1,4 @@
-# Infrastructure as Code: AWS ja Terraform
+## Infrastructure as Code: AWS ja Terraform
 
 Tiedostot:
 |   appi.png
@@ -30,27 +30,27 @@ Tiedostojen tehtävät:
     Verkkosovelluken (python) riippuvuudet
 
 
-## Pohdinta
+### Pohdinta
 
-Mitä hyötyjä Infrastructure as Code tuo verrattuna käsin tehtäviin asennuksiin?
+- Mitä hyötyjä Infrastructure as Code tuo verrattuna käsin tehtäviin asennuksiin?
     - Resurssien automatisointi (palvelimet, verkot jne) voidaan luoda automaattisesti
     - Helppous/nopeus/toistettavuus
         --> Muutamalla komennolla verkkosaitti ylös
         --> Jolloin myyntimielessä, helppo nostaa verkkosivusto/sovellus/vast. myynnin jälkeen ylös
-Mitkä osat ympäristöstä automatisoitiin?
+- Mitkä osat ympäristöstä automatisoitiin?
     - EC2-instanssi (dabian)
     - VPC ja sen julkinen aliverkko
     - Ulkoverkon yhteys (internet gateway)
     - Security group (palomuuri)
     - Dockerin asennus (apt)
     - Tulostiedostot (outputs.tf)
-Mitä tapahtuu Terraform State -tiedostossa?
+- Mitä tapahtuu Terraform State -tiedostossa?
     - Tiedosto sisältää terraformilla ajetun sovellusympäristön tiedot
     - Tiedosto päivittyy sitä mukaan mitä terraformilla tehdään (apply/plan/destroy)
-Millaisia riskejä liittyy Terraform State -tiedoston hallintaan?
+- Millaisia riskejä liittyy Terraform State -tiedoston hallintaan?
     - Tietoturva --> ei pidä julkaista missään julkisissa palveluissa
     - Jos tiedosto häviää/vioittuu, ei terraform tiedä mitä sillä on hallinnoitu
-Miten tämä harjoitus liittyy DevOps- ja CI/CD-ajatteluun?
+- Miten tämä harjoitus liittyy DevOps- ja CI/CD-ajatteluun?
     - Yhdistettiin sovelluskehitystä infran luontiin
         --> terraformilla AWS infra pystyyn
         --> dockerilla sovellus pystyyn
