@@ -29,6 +29,7 @@ Tiedostojen tehtävät:
 - requirements.txt
     Verkkosovelluken (python) riippuvuudet
 
+
 ## Pohdinta
 
 Mitä hyötyjä Infrastructure as Code tuo verrattuna käsin tehtäviin asennuksiin?
