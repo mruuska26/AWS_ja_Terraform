@@ -29,6 +29,16 @@ Tiedostojen tehtävät:
 - requirements.txt
     Verkkosovelluken (python) riippuvuudet
 
+### Docker-kuva
+
+- Python:3.12-slim
+- Flask 3.1.1
+
+Terraformin main.tf user_data "asennuksen automatisointi" kohdassa
+1. Asennetaan docker debianille
+2. Siirretään /app kansion sisältö instanssille
+3. Luodaan docker kuva "dockerfile" määritysten mukaisesti
+4. Käynnistetään flask-sovellus docker-kontissa
 
 ### Pohdinta
 
